@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+nav{
+    background-color:#d4717d;
+    gap: 2rem;
+
+}
+.logo{
+    width:60px;
+    border-radius:87px;
+}
+.navbar-brand{
+    font-weight:800;
+    font-size:35px;
+}
+body{
+    font-family:"Poppins",sans-serif;
+    background-color:#d4717d;
+    
+}
+.nav-menu{
+    display:flex;
+    gap:3rem;
+    margin:3px;
+    padding:0;
+    font-size:20px;
+}
+.image{
+    margin-top:70px;
+    width:45vw;
+}
+.bg-container{
+    background-image:url("https://i.postimg.cc/NGD2f9Yh/design2-removebg-preview.png");
+    background-size:cover;
+
+}
+
+.heading {
+        color:black;
+        font-size: 70px;
+        word-break: break-word;
+        font-weight:800;
+        margin-top:60px;
+        padding:2px;
+        margin-left:100px;
+        letter-spacing: 5px;
+        
+}
+.sub-head{
+    margin-left:110px;
+    margin-top:30px;
+    font-weight:500;
+}
+.review-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size:60px;
+  margin-left:130px;
+}
+
+.review-count {
+  font-size: 26px;
+  color: #444;
+  margin-top:40px;
+}
+
+.stars span {
+  color: #facc15; /* Yellow */
+  font-size: 28px;
+}
+
+.rating {
+  font-weight: bold;
+  font-size: 26px;
+  color: #222;
+  margin-top:40px;
+}
+.button1{
+    background-color:black;
+    color:white;
+    border-radius:40px;
+    margin-left:130px;
+    padding:15px;
+    width:200px;
+    margin-top:20px;
+}
+.button2{
+    border-style:10px solid black;
+    color:black;
+    background-color:white;
+    border-radius:40px;
+    margin-left:80px;
+    padding:15px;
+    width:200px;
+}
+.site-footer {
+  background-color: white;
+  padding: 30px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  color:black;
+  border-top: 2px solid #e0aeb9;
+  font-weight:bold;
+  font-size:100px;
+}
+
+.footer-content p {
+  margin: 0;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+
+
+
+
+
